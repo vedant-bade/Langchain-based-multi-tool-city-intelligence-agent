@@ -41,9 +41,9 @@ The goal of this project is to understand both **how AI agents work internally**
 ```
 Agents_basic/
 
-│── manual_agents_hardcoded.py
+│── manual_agent_hardcoded.py
 │── langchain_agent_create-agent.py
-│── requirements.txt
+│── images/
 │── .env.example
 │── README.md
 ```
