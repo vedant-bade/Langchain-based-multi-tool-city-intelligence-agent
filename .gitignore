@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment Variables
+.env
+
+# unnecessary/concept files
+main.py
+custom_tool_calling.py
+newssummarizer.py
+parallelrunnables.py
+passthroughrunnable.py
+sequencerunnables.py
+
+# UV
+.uv/
+.cache/
